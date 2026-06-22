@@ -1,0 +1,89 @@
+================================================================================
+                REGLAS GENERALES Y NORMAS DEL SERVIDOR — PZ RP
+================================================================================
+Bienvenido a la comunidad. Para garantizar una experiencia de juego de rol (RP)
+inmersiva, justa y agradable para todos, todos los usuarios deben leer y seguir
+las siguientes reglas tanto en Discord como dentro del juego.
+================================================================================
+
+--------------------------------------------------------------------------------
+1. RESPETO Y CONVIVENCIA GENERAL (DISCORD Y COMUNIDAD)
+--------------------------------------------------------------------------------
+  • Respeto Mutuo: Está estrictamente prohibido el acoso, la discriminación, los 
+    insultos fuera de rol (OOC) y los discursos de odio de cualquier tipo.
+  • Separar IC de OOC: Lo que ocurre en el juego (In Character - IC) se queda en
+    el juego. No te tomes los conflictos de facciones o muertes de forma personal
+    fuera de rol (Out of Character - OOC).
+  • Lenguaje y Toxicidad: Mantener una comunicación madura y constructiva en los
+    canales públicos de Discord. Evita crear o fomentar drama o toxicidad.
+  • Spam y Contenido Inapropiado: No se permite el spam, la publicidad no
+    autorizada ni el contenido +18 (NSFW) en ningún canal.
+
+--------------------------------------------------------------------------------
+2. NORMAS DEL SERVIDOR DE ROLEPLAY (IN-GAME)
+--------------------------------------------------------------------------------
+  • Valorar la Vida (Valor Life): Tu personaje no es inmortal. Debes actuar con
+    miedo y precaución ante amenazas lógicas (hordas, grupos armados, etc.).
+  • Powergaming (PG): No realices acciones que serían físicamente imposibles en 
+    la vida real o que no den oportunidad de reacción al otro (ej. levantar muros
+    instantáneos para atrapar a alguien, usar bugs del juego).
+  • Metagaming (MG): No utilices información obtenida fuera de rol (ej. ver en
+    Discord dónde está la base de otra facción) para beneficio de tu personaje.
+  • Nombres Inmersivos: Los nombres de los personajes deben ser realistas y
+    adecuados para un entorno post-apocalíptico (ej. "John Doe", no "PZ_Pro_99").
+
+--------------------------------------------------------------------------------
+3. NORMAS DE PVP Y CONFLICTOS DE FACCIONES
+--------------------------------------------------------------------------------
+El servidor cuenta con un sistema automatizado de detección de PvP. Las reglas
+principales son:
+
+  • PvP Libre ÚNICAMENTE en Guerra: No está permitido atacar o matar a otros
+    jugadores en el mapa general a menos que exista una guerra activa declarada.
+  • Proceso de Guerra:
+    1. Registro: Cada jugador debe estar asociado a su facción en Discord 
+       usando el comando `/guerra registrar_miembro` por un administrador.
+    2. Declaración: La guerra se declara en `#guerras` con `/guerra declarar`.
+    3. Fase de Preparación (24 horas reales): Período de tregua forzada tras la
+       declaración. NO está permitido el PvP. Sirve para prepararse y parlamentar.
+    4. Fase de Guerra Activa (48 horas reales): PvP libre habilitado entre los
+       miembros de las facciones beligerantes.
+    5. Cooldown (7 días reales): Al finalizar la guerra, la facción atacante
+       entra en cooldown y no podrá declarar más guerras durante una semana.
+  • Infracciones de PvP:
+    Cualquier muerte PvP que ocurra fuera de las 48 horas de una guerra activa
+    será reportada de inmediato en `#administracion` con los nombres del asesino,
+    víctima y el arma. Será sancionada por la administración.
+
+--------------------------------------------------------------------------------
+4. MIGRACIONES DE HORDAS Y EVENTOS RP
+--------------------------------------------------------------------------------
+  • Migraciones de Hordas: Eventos lore dinámicos donde grandes grupos de
+    infectados cruzan el mapa.
+    - Se anunciarán de manera inmersiva en `#hordas` (mediante avisos enviados
+      por admins con `/horda anunciar`).
+    - Durante las migraciones el mapa es extremadamente peligroso. Asegura tu base.
+  • Eventos de Rol (RP):
+    - Los eventos oficiales creados por la administración se publican en `#eventos-rp`.
+    - Respeta las reglas específicas y el entorno del evento que determine el 
+      administrador al iniciarlo.
+
+--------------------------------------------------------------------------------
+5. REINICIOS DEL SERVIDOR Y SEGURIDAD
+--------------------------------------------------------------------------------
+  • Reinicio Diario: El servidor se reinicia automáticamente todos los días a las 
+    00:00 (Hora Chile) para limpieza de memoria y rendimiento.
+  • Avisos Previos: El bot avisará en `#anuncios` y por chat in-game con
+    30, 10, 5 y 1 minuto(s) de antelación.
+  • Desconexión Segura: Es responsabilidad de cada jugador buscar un lugar seguro
+    y desconectarse antes del reinicio para evitar la pérdida de datos de su personaje
+    o vehículo (rollback/duplicación).
+
+--------------------------------------------------------------------------------
+6. SISTEMA DE SANCIONES POR INFRACCIONES
+--------------------------------------------------------------------------------
+  • Primera Infracción: Advertencia formal por escrito y registro en la base de datos.
+  • Segunda Infracción: Suspensión temporal del servidor (Ban temporal de 1 a 3 días).
+  • Tercera Infracción: Expulsión permanente (Ban definitivo) tanto de Discord 
+    como del servidor de Project Zomboid.
+================================================================================

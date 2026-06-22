@@ -1,0 +1,30 @@
+# Ignorar base de datos local y base de datos sqlite
+data/
+*.db
+*.db-journal
+*.db-wal
+
+# Ignorar logs
+logs/
+*.log
+
+# Ignorar archivos de configuración privada (contienen tokens)
+config.yaml
+
+# Ignorar archivos del entorno virtual de python y dependencias
+.venv/
+venv/
+env/
+ENV/
+
+# Ignorar archivos compilados de python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignorar carpetas del sistema u otros temporales
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

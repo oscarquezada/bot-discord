@@ -1,0 +1,60 @@
+# =============================================================================
+# PZ-ADMIN — Configuración Principal
+# =============================================================================
+# INSTRUCCIONES:
+#  1. Copia este archivo como "config.yaml"
+#  2. Rellena todos los valores marcados con CAMBIAR
+#  3. NO compartas este archivo (contiene tokens y contraseñas)
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# Servidor Project Zomboid
+# -----------------------------------------------------------------------------
+pz_server:
+  host: "192.168.1.X"            # CAMBIAR — IP del PC servidor en la red
+  rcon_host: "192.168.1.X"       # CAMBIAR — misma IP que arriba
+  rcon_port: 27015               # Puerto RCON (ver ServerOptions.ini del servidor)
+  rcon_password: "CAMBIAR"       # CAMBIAR — contraseña RCON
+
+# -----------------------------------------------------------------------------
+# Bot Discord
+# -----------------------------------------------------------------------------
+discord:
+  token: "CAMBIAR"               # CAMBIAR — token del bot (discord.com/developers)
+  guild_id: 0                    # CAMBIAR — ID de tu servidor Discord
+  admin_role_id: 0               # CAMBIAR — ID del rol "Admin" en Discord
+  main_admin_discord_id: 0      # CAMBIAR — ID de Discord del admin principal
+  faction_leader_role_id: 0     # CAMBIAR — ID del rol "Líder de Facción"
+
+# -----------------------------------------------------------------------------
+# Canales Discord (obtén el ID con clic derecho → Copiar ID)
+# -----------------------------------------------------------------------------
+channels:
+  announcements: 0               # CAMBIAR — #anuncios
+  wars: 0                        # CAMBIAR — #guerras
+  migrations: 0                  # CAMBIAR — #migraciones
+  events: 0                      # CAMBIAR — #eventos
+  admin: 0                       # CAMBIAR — #administracion
+
+# -----------------------------------------------------------------------------
+# Reinicios automáticos del servidor
+# -----------------------------------------------------------------------------
+restart:
+  enabled: true
+  daily_time: "00:00"            # Hora del reinicio diario (HH:MM, hora Chile)
+  warning_minutes: [30, 10, 5, 1]
+
+# -----------------------------------------------------------------------------
+# Sistema de guerras
+# -----------------------------------------------------------------------------
+wars:
+  prep_hours: 24                 # Horas de preparación tras declarar la guerra
+  war_duration_hours: 48         # Duración de la guerra en horas reales
+  attacker_cooldown_days: 7      # Días de cooldown para el atacante tras la guerra
+
+# -----------------------------------------------------------------------------
+# General
+# -----------------------------------------------------------------------------
+general:
+  timezone: "America/Santiago"
+  log_level: "INFO"

@@ -1,0 +1,6 @@
+discord.py>=2.3.0
+apscheduler>=3.10.4
+mcrcon>=0.7.0
+PyYAML>=6.0.1
+aiosqlite>=0.20.0
+pytz>=2024.1

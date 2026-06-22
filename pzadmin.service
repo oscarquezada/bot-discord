@@ -1,0 +1,17 @@
+[Unit]
+Description=PZ-Admin Bot para Project Zomboid RP
+After=network.target
+
+[Service]
+Type=simple
+User=pi
+WorkingDirectory=/home/pi/pz-admin
+ExecStart=/home/pi/pz-admin/venv/bin/python -m bot.main
+Restart=on-failure
+RestartSec=10
+StandardOutput=syslog
+StandardError=syslog
+SyslogIdentifier=pzadmin
+
+[Install]
+WantedBy=multi-user.target

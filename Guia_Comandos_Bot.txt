@@ -1,0 +1,143 @@
+================================================================================
+                    GUÍA DE COMANDOS — BOT "THE DISPATCHER"
+================================================================================
+Esta guía contiene todos los comandos disponibles, el canal de Discord donde
+deben ejecutarse, sus parámetros y los mensajes automáticos correspondientes.
+================================================================================
+
+--------------------------------------------------------------------------------
+1. CANAL: 🔒 #administracion
+--------------------------------------------------------------------------------
+Uso exclusivo para el Administrador Principal y miembros con el rol "Admin".
+
+[COMANDOS PARA EJECUTAR]
+
+  • /horda anunciar [mensaje]
+    - Descripción: Publica tu mensaje de texto de manera inmersiva en el
+      canal #hordas con el nombre y la foto del bot (sin etiquetas ni formato).
+    - Campo:
+      * mensaje: El texto exacto que quieres que diga el bot.
+
+  • /guerra registrar_miembro [nombre_personaje] [nombre_faccion]
+    - Descripción: Asocia un nombre de personaje del juego a una facción.
+      Sirve para que el escáner de logs distinga PvP legal de infracciones.
+    - Campos:
+      * nombre_personaje: El nombre del jugador en Project Zomboid.
+      * nombre_faccion: El nombre exacto de su facción registrada.
+
+  • /servidor estado
+    - Descripción: Consulta el estado del servidor de Project Zomboid y la
+      conexión RCON (Uptime estimado, jugadores conectados, IP y puertos).
+
+  • /servidor jugadores
+    - Descripción: Obtiene la lista en tiempo real de las cuentas conectadas.
+
+  • /servidor mensaje [texto]
+    - Descripción: Envía un aviso global (Broadcast) que aparece directamente
+      en la pantalla de los jugadores conectados dentro del juego.
+    - Campo:
+      * texto: Mensaje que verán los jugadores en el juego.
+
+  • /servidor reiniciar
+    - Descripción: Ejecuta un guardado seguro ("save") y apagado ("quit") en el
+      servidor vía RCON e inicia el script de reinicio automático inmediato.
+
+[INFORMACIÓN QUE LLEGA A ESTE CANAL]
+
+  • Alertas de PvP no autorizado (Infracciones automáticas):
+    Si el bot detecta que un jugador mató a otro en el juego y sus facciones
+    no están en una guerra activa, enviará una alerta con:
+    - Nombre y facción del atacante.
+    - Nombre y facción de la víctima.
+    - Arma utilizada en el asesinato.
+
+
+--------------------------------------------------------------------------------
+2. CANAL: ⚔️ #guerras
+--------------------------------------------------------------------------------
+Espacio público para la declaración y el seguimiento de guerras entre facciones.
+Comandos utilizables por Administradores y miembros con rol "Líder de Facción".
+
+[COMANDOS PARA EJECUTAR]
+
+  • /guerra declarar [mi_faccion] [faccion_enemiga] [motivo]
+    - Descripción: Inicia un conflicto formal. Coloca la guerra en preparación.
+    - Campos:
+      * mi_faccion: Nombre de tu facción (atacante).
+      * faccion_enemiga: Nombre de la facción rival (defensora).
+      * motivo: Casus belli / razón de la guerra.
+
+  • /guerra estado
+    - Descripción: Muestra las guerras que están en preparación o activas,
+      mostrando el tiempo restante para el cambio de estado.
+
+  • /guerra historial
+    - Descripción: Muestra un registro de las últimas 15 guerras finalizadas.
+
+  • /guerra cancelar [id] [notas] (Solo Admins)
+    - Descripción: Cancela una declaración de guerra que aún está en fase de
+      preparación por alguna irregularidad o acuerdo.
+    - Campos:
+      * id: Identificador numérico de la guerra (ej. 1).
+      * notas: Razón de la cancelación (opcional).
+
+[INFORMACIÓN QUE LLEGA A ESTE CANAL]
+
+  • Anuncio de Declaración: Embed detallado con el motivo y tiempos de espera.
+  • Inicio de Guerra: Al terminar las 24 horas de preparación, el bot avisa con
+    mención @everyone que el conflicto está activo (PvP habilitado).
+  • Cierre de Guerra: Al cumplirse las 48 horas de guerra activa, se notifica
+    el alto al fuego y el cooldown de 7 días para la facción atacante.
+
+
+--------------------------------------------------------------------------------
+3. CANAL: 📅 #eventos-rp
+--------------------------------------------------------------------------------
+Espacio público para eventos de rol organizados por la administración.
+
+[COMANDOS PARA EJECUTAR]
+
+  • /evento crear [titulo] [descripcion] [tipo] [fecha_hora_chile]
+    - Descripción: Registra un nuevo evento en la base de datos y lo publica.
+    - Campos:
+      * titulo: Nombre del evento.
+      * descripcion: Explicación y reglas del evento.
+      * tipo: Categoría (ej: general, lore, expedicion) (opcional).
+      * fecha_hora_chile: Fecha y hora en formato AAAA-MM-DD HH:MM (opcional).
+
+  • /evento iniciar [id]
+    - Descripción: Inicia el evento, enviando una notificación con mención @everyone.
+    - Campos:
+      * id: ID del evento.
+
+  • /evento finalizar [id]
+    - Descripción: Concluye formalmente el evento y avisa a la comunidad.
+    - Campos:
+      * id: ID del evento.
+
+  • /evento lista
+    - Descripción: Muestra todos los eventos en preparación y en curso.
+
+
+--------------------------------------------------------------------------------
+4. CANAL: 📢 #anuncios
+--------------------------------------------------------------------------------
+Canal informativo para toda la comunidad. No admite comandos del bot.
+
+[INFORMACIÓN QUE LLEGA A ESTE CANAL]
+
+  • Alertas de reinicio diario programado (00:00 hora Chile):
+    - Advertencias automáticas a los 30, 10, 5 (mención @everyone) y 1 minuto(s).
+  • Notificación de Servidor Apagándose (mantenimiento en progreso).
+  • Notificación de Servidor Online (con confirmación de RCON activa).
+
+
+--------------------------------------------------------------------------------
+5. CANAL: 🧟 #hordas
+--------------------------------------------------------------------------------
+Canal inmersivo de lore. No admite comandos de usuario directos.
+
+[INFORMACIÓN QUE LLEGA A ESTE CANAL]
+
+  • Mensajes de rol del bot enviados mediante el comando `/horda anunciar`.
+================================================================================
